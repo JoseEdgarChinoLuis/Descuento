@@ -21,7 +21,15 @@ public class Descuento {
         System.out.println("Producto 5");
         precio5 = scanner.nextDouble();
 
-        
+        resultado = precio1 + precio2 + precio3 + precio4 + precio5;
+        System.out.println("Resultado es: " + resultado);
+
+        totalDescuento = resultado * DESCUENTO;
+        System.out.println("Total con descuento: " + totalDescuento);
+
+        totalDescuento = resultado - (resultado * DESCUENTO);
+        System.out.println("Total con descuento: " + totalDescuento);
+
     }
 
 }
